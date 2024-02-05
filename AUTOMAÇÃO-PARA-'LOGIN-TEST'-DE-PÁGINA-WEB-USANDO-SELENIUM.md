@@ -2,7 +2,7 @@
        AUTOMAÇÃO PARA LOGIN TEST DE PÁGINA WEB USANDO SELENIUM
 # Índice
 
-1. [Instalando o Selenium](#instalando-o-selenium)
+1. [Instalando o Selenium](https://github.com/RegiMaria/Selenium_I_Login_Test_Shopee/wiki/Instalando-o-Selenium)
 2. [Script Procedural](#script-procedural)
 3. [Script POM - Page Object Model](#script-pom---page-object-model)
 
